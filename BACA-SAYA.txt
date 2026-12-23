@@ -1,0 +1,29 @@
+Rooca Tech - WEBSITE JASA
+
+MEMBUKA
+Ekstrak ZIP ini, lalu klik dua kali index.html.
+
+MENGUBAH NAMA DAN NOMOR WHATSAPP
+Buka js/config.js. Isi nama jasa dan nomor WhatsApp (awali 62, tanpa + atau spasi).
+Judul tab awal juga ada di <title> dalam index.html.
+
+ISI FOLDER
+index.html        teks dan susunan halaman
+css/style.css     warna dan tampilan (warna utama ada di baris :root)
+img/logo.png      logo untuk latar terang
+img/logo-terang.png  logo untuk mode gelap dan footer
+img/ikon*         ikon tab browser dan layar utama ponsel
+js/config.js      nama jasa dan nomor WhatsApp
+img/logo-teks.png  tulisan Rooca Tech di animasi pembuka
+js/intro.js       animasi pembuka saat halaman dibuka
+js/portofolio.js  daftar portofolio, termasuk skripsi dan tugas
+img/portofolio/   gambar portofolio
+js/main.js        formulir dan pesan WhatsApp
+js/scene.js       objek 3D
+js/three.min.js   library Three.js versi 0.149.0, lisensi MIT (jangan diubah)
+
+MENGUNGGAH
+Unggah semua isi folder ini, dengan susunan yang sama, ke public_html di hosting,
+atau seret foldernya ke Netlify. Tidak perlu database, PHP, atau Laravel.
+
+Font dimuat dari Google Fonts. Tanpa internet, halaman memakai font bawaan perangkat.
